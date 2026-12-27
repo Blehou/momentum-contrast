@@ -1,0 +1,5 @@
+Modèle,Accuracy (%),Précision macro (%),Rappel macro (%),F1-score macro (%),Écart CNN (points)
+05_Augmentation_Fine_tuning,86.18,86.08206940183705,86.061611417233,86.00193411597179,1.3600000000000136
+CNN,84.82,85.3,84.63,84.67,0.0
+MoCo initial,83.08,83.33,82.98,82.95,-1.7399999999999949
+MLP,75.21,75.76,74.83,74.63,-9.61

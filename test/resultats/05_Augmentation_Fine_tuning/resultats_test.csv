@@ -1,0 +1,2 @@
+Modèle,Accuracy (%),Précision macro (%),Rappel macro (%),F1-score macro (%)
+05_Augmentation_Fine_tuning,86.18,86.08206940183705,86.061611417233,86.00193411597179

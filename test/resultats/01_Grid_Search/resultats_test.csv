@@ -1,0 +1,2 @@
+Modèle,Accuracy (%),Précision macro (%),Rappel macro (%),F1-score macro (%)
+01_Grid_Search,83.73,84.12607101020993,83.59828102501163,83.61468892969603

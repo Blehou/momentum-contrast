@@ -1,0 +1,7 @@
+id,variante,lr,lr_bloc,wd,l2,Pli 1,Pli 2,Pli 3,Pli 4,Pli 5,moyenne,ecart_type,secondes
+0,Augmentation et fine-tuning partiel,0.01,1e-05,0.0,False,70.0,70.0,85.0,75.0,70.0,74.0,5.830951894845301,93.59489739999844
+1,Augmentation et fine-tuning partiel,0.01,0.0001,0.0,False,75.0,75.0,90.0,85.0,70.0,79.0,7.3484692283495345,446.14785099999426
+2,Augmentation et fine-tuning partiel,0.1,1e-05,0.0,False,75.0,80.0,90.0,70.0,75.0,78.0,6.782329983125268,21.13728059999994
+3,Augmentation et fine-tuning partiel,0.1,0.0001,0.0,False,75.0,75.0,90.0,75.0,55.0,74.0,11.135528725660043,20.440951599986874
+4,Augmentation et fine-tuning partiel,1.0,1e-05,0.0,False,75.0,70.0,85.0,70.0,45.0,69.0,13.19090595827292,17.31250259999797
+5,Augmentation et fine-tuning partiel,1.0,0.0001,0.0,False,60.0,60.0,75.0,70.0,65.0,66.0,5.830951894845301,16.338542700003018

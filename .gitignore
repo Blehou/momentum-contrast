@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MNIST et poids locaux
+data/
+checkpoints/*
+!/checkpoints/README.md
+*.pth
+*.pt
+*.ckpt
